@@ -1,0 +1,156 @@
+@font-face {
+  font-family: 'outfit'; 
+  src: url('../assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-style: normal;
+}
+@font-face {
+    font-family: 'young-serif';
+    src: url('../assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype'); 
+    font-style: normal;
+
+}
+/* Start variables */
+:root {
+    --background-color: white;
+    --body-background: hsl(30, 54%, 90%);
+    --Stone150: hsl(30, 18%, 87%);
+    --Stone600: hsl(30, 10%, 34%);
+    --Stone900: hsl(24, 5%, 18%);
+    --Brown800: hsl(14, 45%, 36%);
+    --Rose800: hsl(332, 51%, 32%);
+    --Rose50: hsl(330, 100%, 98%);
+}
+/* End variables */
+/* Start global rules */
+* {
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    background-color: var(--body-background);
+    display: flex;
+    justify-content: center;
+}
+h1,
+h2 {
+    font-family: 'young-serif', sans-serif;
+    font-weight: 500;
+}
+p,
+h3,
+li {
+    font-family: 'outfit', sans-serif;
+}
+/* End global rules */
+.all {
+    background-color: var(--background-color);
+    max-width: 600px;
+    border-radius: 15px;
+    margin: 50px 25px;
+}
+.main {
+    border-radius: 15px;
+    margin: 25px 25px;
+}
+/* Start recipe */
+.main .image-omelette {
+    width: 550px;
+    border-radius: 15px;
+}
+.main .heading .head {
+    color: var(--Stone900);
+}
+.main .heading p {
+    color: var(--Stone600);
+    font-size: 14px;
+}
+.all .preparation {
+    background-color: var(--Rose50);
+    border-radius: 15px;
+    height: 130px;
+    padding: 1px 25px;
+    margin-left: 20px;
+}
+.all .preparation .prepare-head {
+    color: var(--Rose800);
+    font-size: 17px;
+    font-weight: 500;
+    margin: 17px 0px 0px;
+}
+.all .preparation {
+    padding: 0px 20px;
+}
+.all ul li::marker {
+    color: var(--Rose800);
+}
+.all ul li span,
+.all ol li span {
+    color: var(--Stone900);
+    font-weight: 600;
+}
+.all ul li,
+.all ol li,
+.nutrition p {
+    color: var(--Stone600);
+    font-size: 14px;
+    margin: 5px;
+    padding-left: 10px;
+}
+/* End recipe */
+/* Start ingrediants */
+.ingrediants h2,
+.instructions h2,
+.nutrition h2 {
+    color: var(--Brown800);
+    font-weight: 500;
+    margin: 20px;
+}
+.all .ingrediants ul li::marker,
+.all .instructions ol li::marker {
+    color: var(--Brown800);
+}
+/* End ingrediants */
+/* Start Nutrition */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+td {
+  padding: 12px 30px;
+  text-align: left;
+  border-bottom: 1px solid var(--Stone150);
+}
+tr:last-child td {
+    border-bottom: none;
+}
+table .type {
+    color: var(--Stone600);
+    font-weight: 500;
+}
+table .amount {
+    color: var(--Brown800);
+    font-weight: 550;
+}
+/* End Nutrition */
+@media(max-width: 768px){
+    .all {
+        min-width: 100%; 
+        border-radius: 0px;
+        margin: 0px;
+    }
+    .main {
+        border-radius: 0px;
+        margin: 0px;
+    }
+    .main h1,
+    .main p {
+        margin: 25px 25px;
+    }
+    .main .image-omelette {
+        width: 100%;
+        max-width: 100%; 
+        border-radius: 0px;
+    }
+}
